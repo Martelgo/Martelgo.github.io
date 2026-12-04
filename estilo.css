@@ -1,0 +1,75 @@
+/* Radar de Acumulación · estilo de las páginas públicas (3-dic-2026) */
+:root {
+  --verde: #0e9f6e;
+  --verde-claro: #1fd18f;
+  --tinta: #0f172a;
+  --suave: #475569;
+  --borde: #e2e8f0;
+  --fondo: #ffffff;
+  --papel: #f8fafc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fondo); color: var(--tinta);
+  font: 17px/1.7 -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.caja { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+
+header.barra { border-bottom: 1px solid var(--borde); background: var(--fondo); position: sticky; top: 0; z-index: 5; }
+.barra .caja { display: flex; align-items: center; gap: 14px; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; font-weight: 800; font-size: 1.05rem; }
+.logo svg { width: 32px; height: 32px; flex: none; }
+.logo small { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); }
+nav.menu { margin-left: auto; display: flex; gap: 18px; font-size: .92rem; }
+nav.menu a { color: var(--suave); text-decoration: none; }
+nav.menu a:hover { color: var(--verde); }
+
+.heroe { padding: 56px 0 40px; }
+.heroe h1 { font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
+.heroe p.lead { font-size: 1.12rem; color: var(--suave); margin: 0 0 26px; max-width: 58ch; }
+.pastilla { display: inline-block; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0;
+  border-radius: 999px; padding: 5px 14px; font-size: .85rem; font-weight: 700; margin-bottom: 18px; }
+
+main { padding-bottom: 60px; }
+h2 { font-size: 1.32rem; margin: 38px 0 12px; letter-spacing: -.01em; }
+h3 { font-size: 1.05rem; margin: 26px 0 8px; }
+p, li { color: #1e293b; }
+ul { padding-left: 22px; }
+li { margin: 7px 0; }
+a { color: var(--verde); }
+.nota { color: var(--suave); font-size: .93rem; }
+.fecha { color: var(--suave); font-size: .9rem; margin-top: -6px; }
+
+.tarjetas { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 24px 0; }
+.tarjeta { border: 1px solid var(--borde); border-radius: 14px; padding: 18px 18px 16px; background: var(--papel); }
+.tarjeta b { display: block; margin-bottom: 5px; }
+.tarjeta span { color: var(--suave); font-size: .93rem; }
+
+.recuadro { border: 1px solid var(--borde); border-left: 4px solid var(--verde); border-radius: 10px;
+  background: var(--papel); padding: 16px 18px; margin: 22px 0; }
+.recuadro.ojo { border-left-color: #d97706; background: #fffbeb; }
+.recuadro p:first-child { margin-top: 0; }
+.recuadro p:last-child { margin-bottom: 0; }
+
+table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: .95rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+th { background: var(--papel); font-weight: 700; }
+
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
+.btn { display: inline-block; background: var(--tinta); color: #fff; text-decoration: none;
+  border-radius: 10px; padding: 12px 20px; font-weight: 700; font-size: .96rem; }
+.btn.claro { background: #fff; color: var(--tinta); border: 1px solid var(--borde); }
+.btn:hover { opacity: .9; }
+
+footer { border-top: 1px solid var(--borde); padding: 28px 0 44px; color: var(--suave); font-size: .92rem; }
+footer .caja { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+footer a { color: var(--suave); }
+footer .redes { margin-left: auto; display: flex; gap: 16px; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  nav.menu { gap: 12px; font-size: .86rem; }
+  .logo small { display: none; }
+  footer .redes { margin-left: 0; width: 100%; }
+}
